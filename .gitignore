@@ -1,0 +1,16 @@
+__pycache__
+.mypy_cache
+.ruff_cache
+*.pyc
+*.pyo
+*.pyd
+.venv
+.env
+data
+lightning_logs
+wandb
+checkpoints
+stockfish
+*.ckpt
+*.pgn
+tablebases
